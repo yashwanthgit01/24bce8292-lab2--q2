@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffddd2;
+    font-family: Arial, sans-serif;
+}
+
+/* Center the complete form */
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+/* Main heading */
+.heading {
+    color: #31577d;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+/* Form box */
+.form-box {
+    width: 100%;
+    max-width: 900px;
+    background-color: white;
+    border: 5px solid #527b84;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Header */
+.header {
+    background-color: #edf0f3;
+    text-align: center;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    color: #666;
+}
+
+/* Form content */
+.form-body {
+    padding: 20px 30px;
+}
+
+/* Two column layout */
+.row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.field {
+    width: 50%;
+}
+
+.field label {
+    display: block;
+    color: #35ad98;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.field input[type="text"],
+.field input[type="email"],
+.field input[type="password"],
+.field input[type="number"],
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.field input[type="radio"],
+.field input[type="checkbox"] {
+    margin: 0 3px;
+}
+
+.field input[type="file"] {
+    width: 100%;
+    font-size: 12px;
+}
+
+.full {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* Income slider */
+.income {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.income input {
+    flex: 1;
+}
+
+.income span {
+    background-color: #30b69c;
+    color: white;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+/* Footer */
+.footer {
+    background-color: #edf0f3;
+    padding: 10px 30px;
+    text-align: right;
+    border-top: 1px solid #ddd;
+}
+
+/* Create button */
+button {
+    background-color: #30b69c;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #23977f;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+
+    .row {
+        flex-direction: column;
+    }
+
+    .field {
+        width: 100%;
+    }
+
+}
